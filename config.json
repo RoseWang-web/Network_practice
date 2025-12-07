@@ -1,0 +1,7 @@
+{
+    "app_name": "P2P Configuration Sharer",
+    "version": "1.0.1",
+    "max_connections": 10,
+    "log_level": "DEBUG",
+    "last_updated": "2025-12-05 14:00:00"
+}
